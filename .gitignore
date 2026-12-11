@@ -1,0 +1,12 @@
+#archivos temporales del editor 
+.vscode/
+*.log
+.DS_store
+thumbs.db}
+
+#archivos locales de respaldo 
+*.sql
+*.back
+
+#no subir archivos de configuracion privada de produccion
+.env

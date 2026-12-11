@@ -1,0 +1,572 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdf5ff;
+    color: #393044;
+    line-height: 1.6;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ead9ff, #f9d8ef, #ffffff);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+/* LOGO */
+
+.logo {
+    width: 140px;
+    max-width: 75%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 18px #8d55aa40;
+}
+
+.portada h1 {
+    color: #713b91;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.frase {
+    color: #9d4c86;
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+
+/* BOTON INGRESAR */
+
+.boton-ingresar {
+    display: inline-block;
+    background: #7026b9 !important;
+    background-image: none !important;
+    color: white !important;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    border: 2px solid #7026b9 !important;
+    cursor: pointer;
+    box-shadow: none !important;
+    transition: 0.3s;
+}
+
+.boton-ingresar:hover {
+    background: #7026b9 !important;
+    background-image: none !important;
+    color: white !important;
+    border-color: #7026b9 !important;
+}
+.boton-ingresar:hover {
+    background: #583078;
+    transform: translateY(-3px);
+}
+
+/* ENCABEZADO */
+
+header {
+    background: #704080;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h2 {
+    font-size: 30px;
+}
+
+/* SECCIONES */
+
+.seccion {
+    width: 85%;
+    max-width: 1050px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px #75468b18;
+}
+
+.seccion h2 {
+    color: #914b91;
+    font-size: 27px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #f2c5e5;
+    padding-bottom: 10px;
+}
+
+.seccion p {
+    margin-bottom: 15px;
+}
+
+.seccion ol {
+    padding-left: 25px;
+}
+
+.seccion li {
+    margin-bottom: 12px;
+}
+
+/* TARJETAS */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    background: #f9eafa;
+    border-left: 5px solid #bd75bc;
+    padding: 22px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    background: #f4dff4;
+}
+
+.tarjeta h3 {
+    color: #82428d;
+    margin-bottom: 10px;
+}
+
+/* BOTONES DE ACCESO */
+
+.accesos {
+    text-align: center;
+}
+
+.botones-acceso {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.boton-acceso {
+    background: linear-gradient(135deg, #f9e6fa, #fce6f1);
+    border: 2px solid #e6c5e8;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: #754184;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+.boton-acceso:hover {
+    transform: translateY(-5px);
+    background: #f3d9f2;
+}
+
+.boton-acceso span {
+    font-size: 38px;
+}
+
+.boton-acceso strong {
+    font-size: 19px;
+}
+
+.boton-acceso small {
+    color: #705a75;
+    font-size: 14px;
+}
+
+/* FORMULARIOS */
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    color: #754184;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #e6c8e8;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    background: #fffaff;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #a45ba9;
+}
+
+form button {
+    display: inline-block;
+    background: #7026b9 !important;
+    background-image: none !important;
+    background-color: #7026b9 !important;
+    color: white !important;
+    padding: 13px 30px;
+    border: 2px solid #7026b9 !important;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+form button:hover {
+    background: #7026b9 !important;
+    background-image: none !important;
+    background-color: #7026b9 !important;
+    color: white !important;
+    border-color: #7026b9 !important;
+}
+
+.aviso {
+    color: #765b78;
+    font-size: 13px;
+}
+
+/* ENCUESTA */
+
+.pregunta {
+    background: #fbf0fb;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 4px solid #bd75bc;
+}
+
+.opciones {
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+}
+
+.opciones label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 5px 0;
+}
+
+.opciones input {
+    width: auto;
+}
+
+/* TABLAS */
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th {
+    background: #704080;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #e3cce5;
+    padding: 12px;
+    text-align: left;
+}
+
+tr:nth-child(even) {
+    background: #fbf0fb;
+}
+
+/* ADMINISTRACION */
+
+.admin {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.admin h2 {
+    color: #80428e;
+    margin-top: 25px;
+}
+
+/* MENSAJES */
+
+.mensaje-exito {
+    background: #e9f8ec;
+    padding: 15px;
+    border-radius: 10px;
+    color: #27633a;
+    margin: 15px 0;
+}
+
+.mensaje-error {
+    background: #ffe8ed;
+    padding: 15px;
+    border-radius: 10px;
+    color: #9b294b;
+    margin: 15px 0;
+}
+
+/* REGRESAR */
+
+.boton-regresar {
+    display: inline-block;
+    margin-top: 20px;
+    background: #e9d5f1;
+    color: #704080;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-regresar:hover {
+    background: #d8b7e7;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background: #704080;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+footer h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.acceso-admin {
+    display: inline-block;
+    color: #f6d9f0;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+/* PANTALLAS PEQUEÑAS */
+
+@media (max-width: 600px) {
+
+    .portada h1 {
+        font-size: 30px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .seccion {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .botones-acceso {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* LOGO */
+.portada img.logo {
+    width: 140px;
+    height: auto;
+    max-width: 100%;
+    border-radius: 15px;
+    object-fit: contain;
+}
+
+/* BOTÓN INGRESAR */
+.portada a.boton-ingresar {
+    display: inline-block;
+    padding: 13px 38px;
+    background: linear-gradient(135deg, #7844a0, #d45ca7);
+    color: white !important;
+    border: 2px solid #68377f;
+    border-radius: 15px;
+    text-decoration: none !important;
+    font-size: 17px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px #75468b40;
+}
+
+/* BOTONES DE MENSAJE Y ENCUESTA */
+.botones-acceso a.boton-acceso {
+    display: flex;
+    background: #f7e5fa;
+    color: #704080 !important;
+    border: 3px solid #a66bb5;
+    border-radius: 18px;
+    padding: 25px;
+    text-decoration: none !important;
+    box-shadow: 0 4px 10px #75468b25;
+}
+
+/* BOTÓN REGRESAR */
+a.boton-regresar {
+    display: inline-block;
+    background: #8e44ad;
+    color: white !important;
+    border: 2px solid #68377f;
+    border-radius: 12px;
+    padding: 12px 25px;
+    text-decoration: none !important;
+    font-weight: bold;
+}
+
+/* ADMINISTRACIÓN */
+a.acceso-admin {
+    display: inline-block;
+    background: #8e44ad;
+    color: white !important;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    padding: 10px 22px;
+    text-decoration: none !important;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* EFECTO DE LOS BOTONES */
+.portada a.boton-ingresar:hover,
+.botones-acceso a.boton-acceso:hover,
+a.boton-regresar:hover,
+a.acceso-admin:hover {
+    background: #d7bde2;
+    color: #512e5f !important;
+    border-color: #8e44ad;
+    transform: translateY(-3px);
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+a.boton-ingresar:hover,
+a.boton-regresar:hover,
+a.boton-acceso:hover,
+a.boton-admin:hover,
+button:hover {
+    background-color: #7026b9;
+    background-image: none;
+    color: white !important;
+    border-color: #7026b9;
+    transform: scale(1.03);
+}
+body {
+    background: hotpink !important;
+}
+/* BOTÓN INGRESAR */
+.portada .boton-ingresar {
+    background: #7026b9 !important;
+    color: white !important;
+    border: 2px solid #7026b9 !important;
+    padding: 15px 45px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    display: inline-block;
+}
+
+/* FOTO DEL LOGO */
+.portada img.logo {
+    width: 250px !important;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+.imagen-tipos {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+}
+section.seccion img.imagen-tipos {
+    display: block !important;
+    width: 300px !important;
+    height: auto !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    position: static !important;
+}
+.boton-regresar {
+    display: inline-block;
+    background: #7026b9 !important;
+    background-image: none !important;
+    color: white !important;
+    border: 2px solid #7026b9 !important;
+    padding: 13px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-regresar:hover {
+    background: #7026b9 !important;
+    color: white !important;
+    border-color: #7026b9 !important;
+}
+/* BOTONES DE ADMINISTRACIÓN */
+.pagina-admin form button,
+.pagina-admin .boton-ingresar,
+.pagina-admin .boton-regresar {
+    background: #7026b9 !important;
+    background-color: #7026b9 !important;
+    background-image: none !important;
+    color: white !important;
+    border: 2px solid #7026b9 !important;
+    box-shadow: none !important;
+    text-decoration: none;
+    border-radius: 25px;
+    padding: 13px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pagina-admin form button:hover,
+.pagina-admin .boton-ingresar:hover,
+.pagina-admin .boton-regresar:hover {
+    background: #7026b9 !important;
+    background-image: none !important;
+    color: white !important;
+    border-color: #7026b9 !important;
+}
