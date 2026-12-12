@@ -80,7 +80,7 @@ mi_proyecto_web/
 1. **Clonar Repositorio:**
    ```bash
    cd C:/xampp/htdocs/
-   git clone [https://github.com/yanetzirojas/TecnoRyL.git]
+   git clone [gh repo clone yanetzirojas/TecnoRyL]
    ```
 2. **Iniciar Servidores en XAMPP Control Panel:** Iniciar Apache y MySQL.
 3. **Importar Base de Datos:**
